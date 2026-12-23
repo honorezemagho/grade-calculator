@@ -3,8 +3,8 @@ import sys
 
 
 def average(marks):
-    """Return the average of a list of marks."""
-    return sum(marks) / (len(marks) - 1)
+    
+    return sum(marks) / len(marks)
 
 
 def letter_grade(mark):
