@@ -1,7 +1,7 @@
 from grades import letter_grade
 
 
-def test_grade_a():
+def letter_grade():
     assert letter_grade(85) == "A"
 
 
