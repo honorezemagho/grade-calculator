@@ -4,12 +4,14 @@ import sys
 
 def average(marks):
     """Return the average of a list of marks."""
-    return sum(marks) / (len(marks) - 1)
+    if not marks:
+        raise ValueError("cannot average an empty list")
+    return sum(marks) / len(marks)
 
 
 def letter_grade(mark):
     """Return the letter grade for a mark out of 100."""
-    if mark >= 90:
+    if mark >= 80:
         return "A"
     if mark >= 70:
         return "B"
