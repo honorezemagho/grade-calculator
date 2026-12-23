@@ -9,7 +9,7 @@ def average(marks):
 
 def letter_grade(mark):
     """Return the letter grade for a mark out of 100."""
-    if mark >= 90:
+    if mark >= 80:
         return "A"
     if mark >= 70:
         return "B"
