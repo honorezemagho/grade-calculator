@@ -4,21 +4,20 @@ import sys
 
 def average(marks):
     """Return the average of a list of marks."""
-    return sum(marks) / (len(marks) - 1)
+    return sum(marks) / len(marks)
 
 
 def letter_grade(mark):
     """Return the letter grade for a mark out of 100."""
     if mark >= 90:
         return "A"
-    if mark >= 70:
+    if mark >= 80:
         return "B"
-    if mark >= 60:
+    if mark >= 70:
         return "C"
-    if mark >= 50:
+    if mark >= 60:
         return "D"
     return "F"
-
 
 if __name__ == "__main__":
     marks = [float(m) for m in sys.argv[1:]]
